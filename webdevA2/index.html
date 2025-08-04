@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coconuts</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="main.js" defer></script>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1,user-scalable=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+    <header id="top">
+        <h1>Coconuts.</h1>
+    </header>
+
+    <!-- row of buttons -->
+    <div id="buttonRow">
+        <button id="intro"><span>Crack the Coconut: What Is It?</span></button>
+        <button id="discovery"><span>Coconut Chronicles: The Big Discovery</span></button>
+        <button id="food"><span>Coconut Feast: Tasty Creations!</span></button>
+        <button id="buttonGame"><span>Try your skills in catching coconuts!</span></button>
+    </div>
+
+    <!-- container where section of each info will drop down when their respective button has been pressed -->
+    <div id="infoBox"></div>
+
+    <!-- intro to coconuts -->
+    <section id="coconutsIntro">
+        <h2>What are coconuts?</h2>
+        
+        <h3>Coconuts are the edible fruit of the coconut palm (scientific name being "Cocos Nucifera").</h3>
+
+        <h3>
+            Although they are called coco-NUTs, coconuts are actually not nuts at all, but a type 
+            of drupe (a fleshy fruit with thin skin and a central shell containing the seed, e.g. plums and cherries).
+        </h3>
+        <h6>'Half of coconut with leaves isolated on white background' by Kolesnikovserg</h6>
+        
+        <div id="coconut-container">
+            <img src="images/coconut.jpg" alt="Coconut" width="500" title="Coconut">
+
+            <div id="line-husk"></div>
+            <button id="btn-husk">Husk</button>
+
+            <div id="line-flesh"></div>
+            <button id="btn-flesh">Flesh</button>
+
+        </div>
+
+        <!-- container for the description of the coconut parts -->
+        <div id="description-box"></div>
+
+    </section>
+
+    <!-- discovery of coconuts -->
+    <section id="coconutsDiscovery">
+        <h2>How were coconuts discovered?</h2>
+        
+        <h3>
+            Coconuts were first domesticated by the Austronesian* peoples in Island Southeast Asia and were spread 
+            during the Neolithic** via their seaborne migrations as far east as the Pacific Islands, and as far west 
+            as Madagascar and the Comoros***.
+        </h3>
+
+        <img src="images/austronesian.jpg" alt="Austronesian People" width="500" title="Austronesian Tribe">
+        <h6>'Austronesian tribe' By Alief Iman (Quora)</h6>
+        
+        <h3>
+            Coconuts played a critical role in the long sea voyages of Austronesians by providing a portable source of 
+            food and water, as well as providing building materials for Austronesian outrigger boats.
+        </h3>
+
+        <h5>*One of the world's largest language families, containing over 1200 languages.</h5>
+
+        <h5>**Also known as the New Stone Age, an era where a significant shift in how humans lived and interacted with
+            their environment was observed.</h5>
+
+        <h5>***Country in East Africa</h5>
+    </section>
+
+    <!-- what coconut parts can be eaten or consumed, this part talks about coconut water -->
+    <section id="coconutWater">
+        <h2>What are parts of the coconut can be consumed and what foods are there that use them?</h2>
+
+        <h2>Coconut Water</h2>
+
+        <h3>
+            The coconut water is derived from the inside of a young green coconut. Although the name suggests it,
+            coconut water is not water from the sea or external sources. Instead, coconut water is a naturally occurring 
+            fluid formed during the coconut's growth. The coconut water is also the liquid endosperm* of the fruit, which 
+            serves as a source of nourishment and hydration for the developing embryo.
+        </h3>
+
+        <h5>*The nutritive tissue that surrounds and nourishes the developing embryo</h5>
+
+        <h3>
+            Coconut water, as we know, is either served or drank directly from the coconut through cutting a hole and
+            placing a straw inside, or it is served cold with ice or refrigeration. Coconut water contains high levels of
+            electrolytes, which helps in cooling down body temperature and preventing dehydration, great as a post-workout 
+            drink! Coconut flesh is also usually served together with coconut water. Its delicious taste and texture is simply 
+            irresistable.
+        </h3>
+
+        <img src="images/coconutWater.jpg" alt="Coconut Water" title="Coconut Water" width="500">
+        <h6>'Coconut Water' by Getty Images</h6>
+
+    </section>
+
+    <!-- nasi lemak -->
+    <section id="nasilemak">
+        <h2>Foods that utilise coconut as their ingredients</h2>
+
+        <h2>Coconut Rice</h2>
+
+        <h3>
+            Coconut rice is made from after cooking rice in the rice cooker and then adding coconut milk into the rice and mix. 
+            The coconut milk, obtained from grating and grinding coconut flesh and subsequently mixed with water, 
+            helps to enhance the rice by incorporating a creamy texture, rich flavor and subtle sweetness.
+        </h3>
+
+        <h3>
+            Coconut rice is used as a main component in the popular Asian dish, Nasi Lemak. The coconut rice in Nasi Lemak is
+            the star of this dish as its fragrant scent and flavour elevates the dish's taste and can be paired perfectly with
+            its other partners such as the peanuts and ikan bilis*, cucumber and sambal chilli. 
+        </h3>
+
+        <h5>*Dried anchovies</h5>
+
+        <img src="images/nasilemak.jpg" alt="Nasi Lemak" title="Nasi Lemak" width="500">
+        <h6>'Nasi Lemak' by healthygfasian.com</h6>
+        
+    </section>
+
+    <!-- laksa -->
+    <section id="laksa">
+        <h2>Laksa</h2>
+
+        <h3>
+            Laksa, one of Singapore's most popular dishes, is famous for its complex and delicious flavors, a result of its 
+            unique cultural fusion and aromatic spices. The broth in Laksa utilises coconut milk, which helps to give the broth
+            the rich, creamy and fatty texture we are all familiar with. The coconut milk is added after frying the Laksa paste in 
+            oil, together with palm sugar, fish sauce and prawn stock. 
+        </h3>
+
+        <img src="images/laksa.jpg" alt="Laksa" title="Laksa" width="500">
+        <h6>'Laksa' by 328katonglaksa.sg</h6>
+
+    </section>
+
+    <!-- coconut agar agar jelly -->
+    <section id="jelly">
+        <h2>Coconut Agar Agar Jelly</h2>
+
+        <h3>
+            Coconut Agar Agar Jelly is a refreshing vegan-friendly dessert that primarily uses coconut water and coconut milk for
+            that aromatic and delicious coconut flavour. Each layer of the jelly dessert is either a coconut milk layer or a
+            coconut water layer, stacked upon each other.
+        </h3>
+
+        <img src="images/jelly.jpg" alt="Coconut Agar Agar Jelly" title="Coconut Agar Agar Jelly" width="500">
+        <h6>'Coconut Agar Agar Jelly' by Hot Thai Kitchen</h6>
+
+    </section>
+
+    <section id="game">
+        <h2>Catch the Coconuts!</h2>
+        <button id="startBtn">Start Game</button>
+        <div id="coconutCatcher">
+            <div id="basket"></div>
+            <div id="coconut"></div>
+        </div>
+        <div id="score">Score: 0</div>
+    </section>
+
+    <footer>
+        <img id="qrcode" src="images/qrcode.jpg" alt="QR code to this website" title="Share this QR code with your friends to visit this website!" width="115">
+        <span id="spanFooter">Created by Alvin Mok (250763W) from Lab 02</span>
+        <a id="footerC" href="#top">Return to top</a>
+    </footer>
+
+</body>
+
+</html>
